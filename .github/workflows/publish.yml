@@ -3,7 +3,7 @@ name: Build and Publish to PyPI
 on:
   push:
     tags:
-      - 'v*.*.*'  # Trigger only on version tags
+      - 'v*'      # Trigger on any tag starting with 'v' (e.g. v1.2.3, v1.2.0b9, v1.2.0b9.post1)
 
 jobs:
   build-linux:
