@@ -15,7 +15,7 @@ long_description = (this_directory / "README.md").read_text()
 
 setup(
     name="fast_stringcase",
-    version="1.2.0b9.post1",
+    version="1.2.0b10",
     description="C extension for string case conversions. The logic is ported from and based on stringcase == 1.2.0",
     long_description=long_description,
     long_description_content_type="text/markdown",
@@ -34,7 +34,8 @@ setup(
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
         "Programming Language :: Python :: 3.14",
+        "Programming Language :: Python :: 3.15",
         "Operating System :: OS Independent",
     ],
-    python_requires=">=3.9,<3.15",
+    python_requires=">=3.9,<3.16",
 )

@@ -3,7 +3,7 @@ This project provides a fast and efficient way to convert strings between differ
 
 ## Supported Python Versions
 
-This package supports Python **3.9** through **3.14**.
+This package supports Python **3.9** through **3.15**.
 
 ## Local Deployment and Testing
 
